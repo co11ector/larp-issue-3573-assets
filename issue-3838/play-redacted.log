@@ -1,0 +1,42 @@
+larp           build v1.3.1-amd (AMD build), commit 87f901788e88
+exe            larp.exe 20843520 bytes, SHA-256 a50d13ed91163236030e2c72ccb65831ed09431790933973930877d6afb95b96
+os             Windows 10.0 build 28120
+cpu            13th Gen Intel(R) Core(TM) i5-13600KF, 20 logical processors
+memory         32623 MB of RAM; commit limit 85189 MB (RAM and page file)
+launch         no --console (the settings menu's choice, else Series X) --execute 1 arguments for the title; LARP_CACHE_DIR=<path> LARP_DATA_DIR=<path> LARP_DISPLAY_MODE=fullscreen LARP_DLSS_PATH=<path> LARP_DS_TRIGGERS=1 LARP_FRAME_RATE=60 LARP_FSR_PATH=<path> LARP_PROMPTS=xbox LARP_TRAINER=1
+mods           winmm.dll: C:\WINDOWS\SYSTEM32\winmm.dll (Windows' own, loaded now); program real name while it loaded
+build          Xbox Series master (b99f876b74d4a77f03af5f878223b27bd647b5c35a79d5decd9f716504239e93)
+mapped at      0x7ffaa20e0000 (preferred 0x140000000)
+title          <title-id>, storage <larp>\data\<title-id>/storage (2048 MB)
+console        Xbox Series X
+title dll      xboxbvhbuilder.dll at 0x7ffb2a0c0000
+title dll      amd_fidelityfx_loader_xbox.dll at 0x7ffbe8dc0000
+title dll      libhttpclient.gdk.dll at 0x7ffb29fc0000
+title dll      bink2scarlett.dll at 0x7ffb31f60000
+bound          xboxbvhbuilder.dll: 9 hle, 48 host, 0 title, 0 missing
+bound          amd_fidelityfx_loader_xbox.dll: 4 hle, 18 host, 0 title, 0 missing
+bound          libhttpclient.gdk.dll: 27 hle, 171 host, 0 title, 0 missing
+bound          bink2scarlett.dll: 9 hle, 51 host, 0 title, 0 missing
+bound          game_scarlett_master.exe: 96 hle, 419 host, 72 title, 0 missing
+settings       <larp>\data\<title-id>\settings.ini: 11 of 115 options set: resolution=2560x1440, upscaler_mode=ultra quality, frame_generation=3x, frame_generator=mvfg, first_person=off, reflection_quality=high, rt_directional_shadows=medium, rt_local_shadows=low, shadow_long_shadows=on, tree_tessellation_enabled=on, water_tessellation_quality=medium; fixed by the environment: frame_rate=60 (LARP_FRAME_RATE)
+resolution     the title's output size this run: 2560x1440 from <larp>\data\<title-id>\settings.ini
+resolution     UI memory pool adjusted to 94 MiB for 2560x1440
+gpu            AMD Radeon RX 9070 XT (vendor 0x1002, device 0x7550), driver 32.0.32029.2010, 16191 MB of its own memory, the system's budget for this process 15419 MB
+dlss           DLSS not there: no NGX core (_nvngx.dll, nvngx.dll)
+dlss           FSR: FidelityFX loader <larp>\bin\fsr\amd_fidelityfx_loader_dx12.dll; upscaler versions 4.1.2, 3.1.6, 2.3.4; frame generation versions 4.0.2, 3.1.6
+dlss           DittoSR not there: no <larp>\bin\dittosr\amd_fidelityfx_dx12.dll
+dlss           frame generation by DLSS not there: NGX is not ready (DLSS's line says why)
+dlss           frame generation by FSR available: at most 1 generated to each frame of the title (2x); versions 4.0.2, 3.1.6
+dlss           frame generation by MVFG available: at most 5 generated to each frame of the title (6x)
+dlss           frame generation by DittoSR not there: DittoSR is not there: no <larp>\bin\dittosr\amd_fidelityfx_dx12.dll
+dlss           frame generation by MVFG at the start, 2 generated to each frame (3x); changed in the layer's menu, made at the first present it is on for
+frame rate     the title's settings held a cap of 30 frames a second: made 60 (LARP_FRAME_RATE)
+settings       the title's first settings apply: ours put in: resolution 2560x1440 (the title's 3840x2160), frame_rate 60 (the title's 30), reflection_quality high (the title's low), rt_directional_shadows medium (the title's low), rt_local_shadows low (the title's low), shadow_long_shadows on (the title's off), tree_tessellation_enabled on (the title's off), water_tessellation_quality medium (the title's low)
+settings       the title's own values: resolution=3840x2160, frame_rate=30, scaling_mode=1/1, taa=2, motion_blur=on, motion_blur_limit=16, motion_blur_scale=1, gamma=15, sync_interval=2, desired_fps=30, directional_shadow_quality=high, global_illumination_quality=medium, graphics_quality_preset=0, lighting_quality=medium, local_shadow_quality=high, mirror_quality=high, particle_quality=medium, reflection_quality=low, subsurface_scatter_quality=medium, tessellation=high, texture_quality=high, volumetrics_quality=custom, water_quality=custom, async_compute_enabled=on, alpha_transmission=high, bvh_quality=high, damage_models_enabled=on, decal_quality=high, decoration_texture_shift=0, deepsurface_quality=high, directional_screen_space_shadow_quality=0, fur_display_quality=medium, grass_lod=1, hair_gpu_memory_budget=high, hair_simulation_quality=high, object_detail_distance=1, texture_distance_all=1, texture_distance_high_mat=0.25, texture_distance_medium_mat=0.5, texture_distance_low_mat=1, texture_distance_buildings=1, texture_distance_objects=1, texture_distance_hd_models=1, texture_distance_lone_hd=1, texture_distance_distant=2, texture_distance_far_1=4, texture_distance_far_2=8, texture_distance_far_3=16, texture_distance_far_4=32, small_cull_threshold=1, texture_upgrades_a_frame=5, texture_streaming_quality=medium, lens_flares_screen_res_div_exponent=2, people_texture_limit=ultra, people_props_texture_limit=ultra, pom_quality=medium, rt_directional_shadows=low, rt_local_shadows=low, rt_lod_light_shadows=off, rt_dynamic_shadows=on, shadow_alpha_shadow_quality=medium, shadow_alpha_tinted_shadows=on, shadow_grass_shadows=medium, shadow_long_shadows=off, shadow_particle_shadows=on, shadow_soft_shadows=high, sharpen_intensity=1, ssro_sample_count=2, transfer_queues_enabled=on, tree_quality=medium, tree_tessellation_enabled=off, imposter_quality=medium, vehicle_lod_bias=0, vehicle_texture_limit=ultra, vehicle_hd_count=2, volumetrics_lighting_quality=medium, volumetrics_raymarch_resolution_unclamped=off, water_lighting_quality=high, water_reflection_res_x=512, water_reflection_res_y=256, water_reflection_ssr=on, water_simulation_quality=high, water_surface_wave_sim_quality=high, water_tessellation_quality=low, weapon_texture_limit=medium, world_height_shadow_quality=0, map_msaa=off, vrs_enabled=off, timecycle_quality=medium, texture_level_bias=0
+Mod ViceHook loaded (<larp>\mods\ViceHook.dll).
+Mod Kerosene: left to ViceHook.dll, which loads the .asi files beside it.
+Mod xstore-durables loaded (<larp>\bin\mods\xstore-durables.dll).
+2026-12-12T13:27:59.816280Z  WARN larp_hle::modules::kernel: host DLL: outside the host policy, refused dll="rpcrt4.dll"
+2026-12-12T13:28:00.891290Z  WARN larp_gpu::descriptor::host: host view heap: title slots past 606782 read a null slot count=1245184 end=606782
+2026-12-12T14:17:24.314789Z  WARN larp_gpu::regions: memory the GPU owns: windows of title memory already over a buffer when it was taken (mirrored as before) (said once; diagnostics builds count them with the reservations) at=0xd5d42b190 len=628
+
